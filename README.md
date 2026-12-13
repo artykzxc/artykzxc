@@ -194,10 +194,12 @@ An interactive exploration of encryption concepts.
 [Repository](https://github.com/artykzxc/cryptography-presentation)
 
 <details>
-<summary>Explore all 16 public projects</summary>
+<summary>Explore all 17 public projects</summary>
 
 | Repository | Language | Release |
 | :--- | :--- | :--- |
+| [quiz-nexus](https://github.com/artykzxc/quiz-nexus) | TypeScript | — |
+| [quiz](https://github.com/artykzxc/quiz) | JavaScript | — |
 | [social-matrix](https://github.com/artykzxc/social-matrix) | TypeScript | v1.0.0 |
 | [social-srs-presentation](https://github.com/artykzxc/social-srs-presentation) | TypeScript | — |
 | [social-interaction-presentation](https://github.com/artykzxc/social-interaction-presentation) | JavaScript | — |
@@ -206,7 +208,6 @@ An interactive exploration of encryption concepts.
 | [student-space](https://github.com/artykzxc/student-space) | HTML | — |
 | [it-industry-presentation](https://github.com/artykzxc/it-industry-presentation) | CSS | — |
 | [arch-caelestia-guide](https://github.com/artykzxc/arch-caelestia-guide) | Other | — |
-| [quiz](https://github.com/artykzxc/quiz) | JavaScript | — |
 | [project-2](https://github.com/artykzxc/project-2) | HTML | — |
 | [cryptography-presentation](https://github.com/artykzxc/cryptography-presentation) | HTML | — |
 | [transposition-cipher](https://github.com/artykzxc/transposition-cipher) | HTML | — |
