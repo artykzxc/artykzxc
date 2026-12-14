@@ -1,11 +1,59 @@
 {
   "schema_version": 1,
   "username": "artykzxc",
-  "generated_at": "2026-12-13T13:27:53.248687+00:00",
-  "total_projects": 17,
+  "generated_at": "2026-12-14T14:02:27.356203+00:00",
+  "total_projects": 19,
   "total_stars": 0,
   "total_forks": 0,
   "projects": [
+    {
+      "id": 1495844973,
+      "name": "1A",
+      "description": "1A — Academic Experience. Mobile-first academic schedule PWA.",
+      "url": "https://github.com/artykzxc/1A",
+      "homepage": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "created_at": "2026-12-14T05:10:11Z",
+      "updated_at": "2026-12-14T05:10:21Z",
+      "pushed_at": "2026-12-14T12:09:09Z",
+      "release": "v2.0.0"
+    },
+    {
+      "id": 1490616589,
+      "name": "student-space",
+      "description": "Premium student schedule, academic analytics and knowledge base — single-file web application.",
+      "url": "https://github.com/artykzxc/student-space",
+      "homepage": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "created_at": "2026-12-10T00:39:20Z",
+      "updated_at": "2026-12-13T20:51:23Z",
+      "pushed_at": "2026-12-13T20:27:26Z",
+      "release": null
+    },
+    {
+      "id": 1495373471,
+      "name": "nexus-os",
+      "description": "NEXUS OS — Interactive browser-based operating environment",
+      "url": "https://github.com/artykzxc/nexus-os",
+      "homepage": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "created_at": "2026-12-13T18:39:17Z",
+      "updated_at": "2026-12-13T18:39:27Z",
+      "pushed_at": "2026-12-13T18:42:35Z",
+      "release": null
+    },
     {
       "id": 1494825812,
       "name": "quiz-nexus",
@@ -19,7 +67,7 @@
       "archived": false,
       "created_at": "2026-12-13T09:04:34Z",
       "updated_at": "2026-12-13T10:07:51Z",
-      "pushed_at": "2026-12-13T12:49:04Z",
+      "pushed_at": "2026-12-13T17:16:09Z",
       "release": null
     },
     {
@@ -129,22 +177,6 @@
       "created_at": "2026-12-10T11:28:18Z",
       "updated_at": "2026-12-10T11:29:26Z",
       "pushed_at": "2026-12-10T11:29:21Z",
-      "release": null
-    },
-    {
-      "id": 1490616589,
-      "name": "student-space",
-      "description": "Premium student schedule, academic analytics and knowledge base — single-file web application.",
-      "url": "https://github.com/artykzxc/student-space",
-      "homepage": "",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "archived": false,
-      "created_at": "2026-12-10T00:39:20Z",
-      "updated_at": "2026-12-10T00:39:32Z",
-      "pushed_at": "2026-12-10T00:39:26Z",
       "release": null
     },
     {

@@ -194,10 +194,13 @@ An interactive exploration of encryption concepts.
 [Repository](https://github.com/artykzxc/cryptography-presentation)
 
 <details>
-<summary>Explore all 17 public projects</summary>
+<summary>Explore all 19 public projects</summary>
 
 | Repository | Language | Release |
 | :--- | :--- | :--- |
+| [1A](https://github.com/artykzxc/1A) | JavaScript | v2.0.0 |
+| [student-space](https://github.com/artykzxc/student-space) | Python | — |
+| [nexus-os](https://github.com/artykzxc/nexus-os) | TypeScript | — |
 | [quiz-nexus](https://github.com/artykzxc/quiz-nexus) | TypeScript | — |
 | [quiz](https://github.com/artykzxc/quiz) | JavaScript | — |
 | [social-matrix](https://github.com/artykzxc/social-matrix) | TypeScript | v1.0.0 |
@@ -205,7 +208,6 @@ An interactive exploration of encryption concepts.
 | [social-interaction-presentation](https://github.com/artykzxc/social-interaction-presentation) | JavaScript | — |
 | [it-engineering-ecosystem](https://github.com/artykzxc/it-engineering-ecosystem) | HTML | — |
 | [it-roles-presentation](https://github.com/artykzxc/it-roles-presentation) | HTML | — |
-| [student-space](https://github.com/artykzxc/student-space) | HTML | — |
 | [it-industry-presentation](https://github.com/artykzxc/it-industry-presentation) | CSS | — |
 | [arch-caelestia-guide](https://github.com/artykzxc/arch-caelestia-guide) | Other | — |
 | [project-2](https://github.com/artykzxc/project-2) | HTML | — |
