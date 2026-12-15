@@ -161,7 +161,7 @@ All are part of the learning process.
 
 Interactive sociology and network visualization.
 
-[Repository](https://github.com/artykzxc/social-matrix) · [Open project](https://artykzxc.github.io/social-matrix/) · `v1.0.0`
+[Repository](https://github.com/artykzxc/social-matrix) · [Open project](https://artykzxc.github.io/social-matrix/) · `v1.1.0`
 
 #### Social Nexus
 
@@ -194,16 +194,17 @@ An interactive exploration of encryption concepts.
 [Repository](https://github.com/artykzxc/cryptography-presentation)
 
 <details>
-<summary>Explore all 19 public projects</summary>
+<summary>Explore all 20 public projects</summary>
 
 | Repository | Language | Release |
 | :--- | :--- | :--- |
+| [social-matrix](https://github.com/artykzxc/social-matrix) | TypeScript | v1.1.0 |
+| [magnetic-field](https://github.com/artykzxc/magnetic-field) | TypeScript | — |
 | [1A](https://github.com/artykzxc/1A) | JavaScript | v2.0.0 |
 | [student-space](https://github.com/artykzxc/student-space) | Python | — |
 | [nexus-os](https://github.com/artykzxc/nexus-os) | TypeScript | — |
 | [quiz-nexus](https://github.com/artykzxc/quiz-nexus) | TypeScript | — |
 | [quiz](https://github.com/artykzxc/quiz) | JavaScript | — |
-| [social-matrix](https://github.com/artykzxc/social-matrix) | TypeScript | v1.0.0 |
 | [social-srs-presentation](https://github.com/artykzxc/social-srs-presentation) | TypeScript | — |
 | [social-interaction-presentation](https://github.com/artykzxc/social-interaction-presentation) | JavaScript | — |
 | [it-engineering-ecosystem](https://github.com/artykzxc/it-engineering-ecosystem) | HTML | — |
