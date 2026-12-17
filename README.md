@@ -161,7 +161,7 @@ All are part of the learning process.
 
 Interactive sociology and network visualization.
 
-[Repository](https://github.com/artykzxc/social-matrix) · [Open project](https://artykzxc.github.io/social-matrix/) · `v1.1.0`
+[Repository](https://github.com/artykzxc/social-matrix) · [Open project](https://artykzxc.github.io/social-matrix/) · `v1.2.0`
 
 #### Social Nexus
 
@@ -198,7 +198,7 @@ An interactive exploration of encryption concepts.
 
 | Repository | Language | Release |
 | :--- | :--- | :--- |
-| [social-matrix](https://github.com/artykzxc/social-matrix) | TypeScript | v1.1.0 |
+| [social-matrix](https://github.com/artykzxc/social-matrix) | TypeScript | v1.2.0 |
 | [magnetic-field](https://github.com/artykzxc/magnetic-field) | TypeScript | — |
 | [1A](https://github.com/artykzxc/1A) | JavaScript | v2.0.0 |
 | [student-space](https://github.com/artykzxc/student-space) | Python | — |
