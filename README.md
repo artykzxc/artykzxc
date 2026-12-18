@@ -198,9 +198,9 @@ An interactive exploration of encryption concepts.
 
 | Repository | Language | Release |
 | :--- | :--- | :--- |
+| [1A](https://github.com/artykzxc/1A) | JavaScript | v3.0.1 |
 | [social-matrix](https://github.com/artykzxc/social-matrix) | TypeScript | v1.2.0 |
 | [magnetic-field](https://github.com/artykzxc/magnetic-field) | TypeScript | — |
-| [1A](https://github.com/artykzxc/1A) | JavaScript | v2.0.0 |
 | [student-space](https://github.com/artykzxc/student-space) | Python | — |
 | [nexus-os](https://github.com/artykzxc/nexus-os) | TypeScript | — |
 | [quiz-nexus](https://github.com/artykzxc/quiz-nexus) | TypeScript | — |

@@ -1085,7 +1085,7 @@
   
         <line x1="600" y1="470"
               x2="600.00" y2="350.00"
-              stroke="#60a5fa"
+              stroke="#fde047"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
@@ -1097,7 +1097,7 @@
         
         <line x1="600" y1="470"
               x2="747.22" y2="530.00"
-              stroke="#fde047"
+              stroke="#60a5fa"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
@@ -1206,7 +1206,7 @@
 
   <g class="signals">
     
-        <circle r="2.5" fill="#60a5fa">
+        <circle r="2.5" fill="#fde047">
           <animateMotion
             path="M600 470 L600.00 350.00"
             dur="6.12s"
@@ -1230,7 +1230,7 @@
                    repeatCount="indefinite"/>
         </circle>
         
-        <circle r="2.5" fill="#fde047">
+        <circle r="2.5" fill="#60a5fa">
           <animateMotion
             path="M600 470 L747.22 530.00"
             dur="4.46s"
@@ -1450,21 +1450,21 @@
 
   
         <g>
-          <title>social-matrix</title>
+          <title>1A</title>
 
           <circle cx="600.00" cy="350.00"
                   r="26.00"
-                  fill="#60a5fa" opacity=".04"/>
+                  fill="#fde047" opacity=".04"/>
 
           <circle cx="600.00" cy="350.00"
                   r="19.00"
-                  stroke="#60a5fa"
+                  stroke="#fde047"
                   stroke-dasharray="2 6"
                   fill="none" opacity=".4"/>
 
           <circle cx="600.00" cy="350.00"
                   r="12.00"
-                  fill="#60a5fa"
+                  fill="#fde047"
                   opacity=".85"/>
 
           <ellipse cx="600.00" cy="350.00"
@@ -1472,23 +1472,23 @@
                    ry="5"
                    transform="rotate(-25 600.00 350.00)"
                    fill="none"
-                   stroke="#60a5fa"/>
+                   stroke="#fde047"/>
 
           <text x="600.00" y="388.00"
                 text-anchor="middle"
                 font-size="11"
-                fill="#e2e8f0">social-matrix</text>
+                fill="#e2e8f0">1A</text>
 
           <text x="600.00" y="402.00"
                 text-anchor="middle"
                 font-size="9"
-                fill="#60a5fa">
-            TypeScript
+                fill="#fde047">
+            JavaScript
           </text>
         </g>
         
         <g>
-          <title>magnetic-field</title>
+          <title>social-matrix</title>
 
           <circle cx="747.22" cy="410.00"
                   r="26.00"
@@ -1515,7 +1515,7 @@
           <text x="747.22" y="448.00"
                 text-anchor="middle"
                 font-size="11"
-                fill="#e2e8f0">magnetic-field</text>
+                fill="#e2e8f0">social-matrix</text>
 
           <text x="747.22" y="462.00"
                 text-anchor="middle"
@@ -1526,21 +1526,21 @@
         </g>
         
         <g>
-          <title>1A</title>
+          <title>magnetic-field</title>
 
           <circle cx="747.22" cy="530.00"
                   r="26.00"
-                  fill="#fde047" opacity=".04"/>
+                  fill="#60a5fa" opacity=".04"/>
 
           <circle cx="747.22" cy="530.00"
                   r="19.00"
-                  stroke="#fde047"
+                  stroke="#60a5fa"
                   stroke-dasharray="2 6"
                   fill="none" opacity=".4"/>
 
           <circle cx="747.22" cy="530.00"
                   r="12.00"
-                  fill="#fde047"
+                  fill="#60a5fa"
                   opacity=".85"/>
 
           <ellipse cx="747.22" cy="530.00"
@@ -1548,18 +1548,18 @@
                    ry="5"
                    transform="rotate(-25 747.22 530.00)"
                    fill="none"
-                   stroke="#fde047"/>
+                   stroke="#60a5fa"/>
 
           <text x="747.22" y="568.00"
                 text-anchor="middle"
                 font-size="11"
-                fill="#e2e8f0">1A</text>
+                fill="#e2e8f0">magnetic-field</text>
 
           <text x="747.22" y="582.00"
                 text-anchor="middle"
                 font-size="9"
-                fill="#fde047">
-            JavaScript
+                fill="#60a5fa">
+            TypeScript
           </text>
         </g>
         
