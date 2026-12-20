@@ -194,10 +194,11 @@ An interactive exploration of encryption concepts.
 [Repository](https://github.com/artykzxc/cryptography-presentation)
 
 <details>
-<summary>Explore all 20 public projects</summary>
+<summary>Explore all 21 public projects</summary>
 
 | Repository | Language | Release |
 | :--- | :--- | :--- |
+| [english-lab](https://github.com/artykzxc/english-lab) | HTML | v1.0.0 |
 | [1A](https://github.com/artykzxc/1A) | JavaScript | v3.0.1 |
 | [social-matrix](https://github.com/artykzxc/social-matrix) | TypeScript | v1.2.0 |
 | [magnetic-field](https://github.com/artykzxc/magnetic-field) | TypeScript | — |
