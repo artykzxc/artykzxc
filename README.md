@@ -198,8 +198,8 @@ An interactive exploration of encryption concepts.
 
 | Repository | Language | Release |
 | :--- | :--- | :--- |
+| [1A](https://github.com/artykzxc/1A) | JavaScript | v4.0.0 |
 | [english-lab](https://github.com/artykzxc/english-lab) | HTML | v1.0.0 |
-| [1A](https://github.com/artykzxc/1A) | JavaScript | v3.0.1 |
 | [social-matrix](https://github.com/artykzxc/social-matrix) | TypeScript | v1.2.0 |
 | [magnetic-field](https://github.com/artykzxc/magnetic-field) | TypeScript | — |
 | [student-space](https://github.com/artykzxc/student-space) | Python | — |
