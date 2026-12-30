@@ -1,11 +1,43 @@
 {
   "schema_version": 1,
   "username": "artykzxc",
-  "generated_at": "2026-12-29T07:05:04.432427+00:00",
+  "generated_at": "2026-12-30T06:23:15.994171+00:00",
   "total_projects": 21,
   "total_stars": 0,
   "total_forks": 0,
   "projects": [
+    {
+      "id": 1490395765,
+      "name": "arch-caelestia-guide",
+      "description": "",
+      "url": "https://github.com/artykzxc/arch-caelestia-guide",
+      "homepage": "",
+      "language": "Other",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "created_at": "2026-12-09T20:06:17Z",
+      "updated_at": "2026-12-09T20:06:19Z",
+      "pushed_at": "2026-12-29T12:34:29Z",
+      "release": null
+    },
+    {
+      "id": 1488808718,
+      "name": "quiz",
+      "description": "",
+      "url": "https://github.com/artykzxc/quiz",
+      "homepage": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "created_at": "2026-12-08T17:32:45Z",
+      "updated_at": "2026-12-08T17:36:54Z",
+      "pushed_at": "2026-12-29T12:04:53Z",
+      "release": null
+    },
     {
       "id": 1495844973,
       "name": "1A",
@@ -140,22 +172,6 @@
       "release": null
     },
     {
-      "id": 1488808718,
-      "name": "quiz",
-      "description": "",
-      "url": "https://github.com/artykzxc/quiz",
-      "homepage": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "archived": false,
-      "created_at": "2026-12-08T17:32:45Z",
-      "updated_at": "2026-12-08T17:36:54Z",
-      "pushed_at": "2026-12-13T09:02:43Z",
-      "release": null
-    },
-    {
       "id": 1492950722,
       "name": "social-srs-presentation",
       "description": "Социализация личности — презентация по социологии",
@@ -233,22 +249,6 @@
       "created_at": "2026-12-09T19:52:31Z",
       "updated_at": "2026-12-09T22:36:40Z",
       "pushed_at": "2026-12-09T21:36:36Z",
-      "release": null
-    },
-    {
-      "id": 1490395765,
-      "name": "arch-caelestia-guide",
-      "description": "",
-      "url": "https://github.com/artykzxc/arch-caelestia-guide",
-      "homepage": "",
-      "language": "Other",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "archived": false,
-      "created_at": "2026-12-09T20:06:17Z",
-      "updated_at": "2026-12-09T20:06:19Z",
-      "pushed_at": "2026-12-09T20:21:03Z",
       "release": null
     },
     {

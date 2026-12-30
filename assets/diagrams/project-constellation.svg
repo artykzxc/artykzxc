@@ -1085,31 +1085,31 @@
   
         <line x1="600" y1="470"
               x2="600.00" y2="350.00"
-              stroke="#fde047"
+              stroke="#94a3b8"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
         <line x1="600" y1="470"
               x2="747.22" y2="410.00"
-              stroke="#fb923c"
+              stroke="#fde047"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
         <line x1="600" y1="470"
               x2="747.22" y2="530.00"
-              stroke="#60a5fa"
+              stroke="#fde047"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
         <line x1="600" y1="470"
               x2="600.00" y2="590.00"
-              stroke="#60a5fa"
+              stroke="#fb923c"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
         <line x1="600" y1="470"
               x2="452.78" y2="530.00"
-              stroke="#fbbf24"
+              stroke="#60a5fa"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
@@ -1121,13 +1121,13 @@
         
         <line x1="600" y1="470"
               x2="811.00" y2="297.08"
-              stroke="#60a5fa"
+              stroke="#fbbf24"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
         <line x1="600" y1="470"
               x2="912.11" y2="419.25"
-              stroke="#fde047"
+              stroke="#60a5fa"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
@@ -1139,13 +1139,13 @@
         
         <line x1="600" y1="470"
               x2="763.60" y2="667.67"
-              stroke="#fde047"
+              stroke="#60a5fa"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
         <line x1="600" y1="470"
               x2="570.70" y2="699.03"
-              stroke="#fb923c"
+              stroke="#fde047"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
@@ -1157,13 +1157,13 @@
         
         <line x1="600" y1="470"
               x2="287.89" y2="520.75"
-              stroke="#c084fc"
+              stroke="#fb923c"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
         <line x1="600" y1="470"
               x2="305.99" y2="379.20"
-              stroke="#94a3b8"
+              stroke="#c084fc"
               stroke-dasharray="3 8"
               opacity=".12"/>
         
@@ -1212,7 +1212,7 @@
 
   <g class="signals">
     
-        <circle r="2.5" fill="#fde047">
+        <circle r="2.5" fill="#94a3b8">
           <animateMotion
             path="M600 470 L600.00 350.00"
             dur="6.12s"
@@ -1224,7 +1224,7 @@
                    repeatCount="indefinite"/>
         </circle>
         
-        <circle r="2.5" fill="#fb923c">
+        <circle r="2.5" fill="#fde047">
           <animateMotion
             path="M600 470 L747.22 410.00"
             dur="8.74s"
@@ -1236,7 +1236,7 @@
                    repeatCount="indefinite"/>
         </circle>
         
-        <circle r="2.5" fill="#60a5fa">
+        <circle r="2.5" fill="#fde047">
           <animateMotion
             path="M600 470 L747.22 530.00"
             dur="4.46s"
@@ -1248,7 +1248,7 @@
                    repeatCount="indefinite"/>
         </circle>
         
-        <circle r="2.5" fill="#60a5fa">
+        <circle r="2.5" fill="#fb923c">
           <animateMotion
             path="M600 470 L600.00 590.00"
             dur="7.43s"
@@ -1260,7 +1260,7 @@
                    repeatCount="indefinite"/>
         </circle>
         
-        <circle r="2.5" fill="#fbbf24">
+        <circle r="2.5" fill="#60a5fa">
           <animateMotion
             path="M600 470 L452.78 530.00"
             dur="6.12s"
@@ -1284,7 +1284,7 @@
                    repeatCount="indefinite"/>
         </circle>
         
-        <circle r="2.5" fill="#60a5fa">
+        <circle r="2.5" fill="#fbbf24">
           <animateMotion
             path="M600 470 L811.00 297.08"
             dur="6.21s"
@@ -1296,7 +1296,7 @@
                    repeatCount="indefinite"/>
         </circle>
         
-        <circle r="2.5" fill="#fde047">
+        <circle r="2.5" fill="#60a5fa">
           <animateMotion
             path="M600 470 L912.11 419.25"
             dur="4.31s"
@@ -1320,7 +1320,7 @@
                    repeatCount="indefinite"/>
         </circle>
         
-        <circle r="2.5" fill="#fde047">
+        <circle r="2.5" fill="#60a5fa">
           <animateMotion
             path="M600 470 L763.60 667.67"
             dur="7.74s"
@@ -1332,7 +1332,7 @@
                    repeatCount="indefinite"/>
         </circle>
         
-        <circle r="2.5" fill="#fb923c">
+        <circle r="2.5" fill="#fde047">
           <animateMotion
             path="M600 470 L570.70 699.03"
             dur="8.99s"
@@ -1356,7 +1356,7 @@
                    repeatCount="indefinite"/>
         </circle>
         
-        <circle r="2.5" fill="#c084fc">
+        <circle r="2.5" fill="#fb923c">
           <animateMotion
             path="M600 470 L287.89 520.75"
             dur="6.14s"
@@ -1368,7 +1368,7 @@
                    repeatCount="indefinite"/>
         </circle>
         
-        <circle r="2.5" fill="#94a3b8">
+        <circle r="2.5" fill="#c084fc">
           <animateMotion
             path="M600 470 L305.99 379.20"
             dur="4.34s"
@@ -1468,21 +1468,21 @@
 
   
         <g>
-          <title>1A</title>
+          <title>arch-caelestia-guide</title>
 
           <circle cx="600.00" cy="350.00"
                   r="26.00"
-                  fill="#fde047" opacity=".04"/>
+                  fill="#94a3b8" opacity=".04"/>
 
           <circle cx="600.00" cy="350.00"
                   r="19.00"
-                  stroke="#fde047"
+                  stroke="#94a3b8"
                   stroke-dasharray="2 6"
                   fill="none" opacity=".4"/>
 
           <circle cx="600.00" cy="350.00"
                   r="12.00"
-                  fill="#fde047"
+                  fill="#94a3b8"
                   opacity=".85"/>
 
           <ellipse cx="600.00" cy="350.00"
@@ -1490,14 +1490,90 @@
                    ry="5"
                    transform="rotate(-25 600.00 350.00)"
                    fill="none"
-                   stroke="#fde047"/>
+                   stroke="#94a3b8"/>
 
           <text x="600.00" y="388.00"
                 text-anchor="middle"
                 font-size="11"
-                fill="#e2e8f0">1A</text>
+                fill="#e2e8f0">arch-caelestia-guide</text>
 
           <text x="600.00" y="402.00"
+                text-anchor="middle"
+                font-size="9"
+                fill="#94a3b8">
+            Other
+          </text>
+        </g>
+        
+        <g>
+          <title>quiz</title>
+
+          <circle cx="747.22" cy="410.00"
+                  r="26.00"
+                  fill="#fde047" opacity=".04"/>
+
+          <circle cx="747.22" cy="410.00"
+                  r="19.00"
+                  stroke="#fde047"
+                  stroke-dasharray="2 6"
+                  fill="none" opacity=".4"/>
+
+          <circle cx="747.22" cy="410.00"
+                  r="12.00"
+                  fill="#fde047"
+                  opacity=".85"/>
+
+          <ellipse cx="747.22" cy="410.00"
+                   rx="20.00"
+                   ry="5"
+                   transform="rotate(-25 747.22 410.00)"
+                   fill="none"
+                   stroke="#fde047"/>
+
+          <text x="747.22" y="448.00"
+                text-anchor="middle"
+                font-size="11"
+                fill="#e2e8f0">quiz</text>
+
+          <text x="747.22" y="462.00"
+                text-anchor="middle"
+                font-size="9"
+                fill="#fde047">
+            JavaScript
+          </text>
+        </g>
+        
+        <g>
+          <title>1A</title>
+
+          <circle cx="747.22" cy="530.00"
+                  r="26.00"
+                  fill="#fde047" opacity=".04"/>
+
+          <circle cx="747.22" cy="530.00"
+                  r="19.00"
+                  stroke="#fde047"
+                  stroke-dasharray="2 6"
+                  fill="none" opacity=".4"/>
+
+          <circle cx="747.22" cy="530.00"
+                  r="12.00"
+                  fill="#fde047"
+                  opacity=".85"/>
+
+          <ellipse cx="747.22" cy="530.00"
+                   rx="20.00"
+                   ry="5"
+                   transform="rotate(-25 747.22 530.00)"
+                   fill="none"
+                   stroke="#fde047"/>
+
+          <text x="747.22" y="568.00"
+                text-anchor="middle"
+                font-size="11"
+                fill="#e2e8f0">1A</text>
+
+          <text x="747.22" y="582.00"
                 text-anchor="middle"
                 font-size="9"
                 fill="#fde047">
@@ -1508,34 +1584,34 @@
         <g>
           <title>english-lab</title>
 
-          <circle cx="747.22" cy="410.00"
+          <circle cx="600.00" cy="590.00"
                   r="26.00"
                   fill="#fb923c" opacity=".04"/>
 
-          <circle cx="747.22" cy="410.00"
+          <circle cx="600.00" cy="590.00"
                   r="19.00"
                   stroke="#fb923c"
                   stroke-dasharray="2 6"
                   fill="none" opacity=".4"/>
 
-          <circle cx="747.22" cy="410.00"
+          <circle cx="600.00" cy="590.00"
                   r="12.00"
                   fill="#fb923c"
                   opacity=".85"/>
 
-          <ellipse cx="747.22" cy="410.00"
+          <ellipse cx="600.00" cy="590.00"
                    rx="20.00"
                    ry="5"
-                   transform="rotate(-25 747.22 410.00)"
+                   transform="rotate(-25 600.00 590.00)"
                    fill="none"
                    stroke="#fb923c"/>
 
-          <text x="747.22" y="448.00"
+          <text x="600.00" y="628.00"
                 text-anchor="middle"
                 font-size="11"
                 fill="#e2e8f0">english-lab</text>
 
-          <text x="747.22" y="462.00"
+          <text x="600.00" y="642.00"
                 text-anchor="middle"
                 font-size="9"
                 fill="#fb923c">
@@ -1546,34 +1622,34 @@
         <g>
           <title>social-matrix</title>
 
-          <circle cx="747.22" cy="530.00"
+          <circle cx="452.78" cy="530.00"
                   r="26.00"
                   fill="#60a5fa" opacity=".04"/>
 
-          <circle cx="747.22" cy="530.00"
+          <circle cx="452.78" cy="530.00"
                   r="19.00"
                   stroke="#60a5fa"
                   stroke-dasharray="2 6"
                   fill="none" opacity=".4"/>
 
-          <circle cx="747.22" cy="530.00"
+          <circle cx="452.78" cy="530.00"
                   r="12.00"
                   fill="#60a5fa"
                   opacity=".85"/>
 
-          <ellipse cx="747.22" cy="530.00"
+          <ellipse cx="452.78" cy="530.00"
                    rx="20.00"
                    ry="5"
-                   transform="rotate(-25 747.22 530.00)"
+                   transform="rotate(-25 452.78 530.00)"
                    fill="none"
                    stroke="#60a5fa"/>
 
-          <text x="747.22" y="568.00"
+          <text x="452.78" y="568.00"
                 text-anchor="middle"
                 font-size="11"
                 fill="#e2e8f0">social-matrix</text>
 
-          <text x="747.22" y="582.00"
+          <text x="452.78" y="582.00"
                 text-anchor="middle"
                 font-size="9"
                 fill="#60a5fa">
@@ -1583,82 +1659,6 @@
         
         <g>
           <title>magnetic-field</title>
-
-          <circle cx="600.00" cy="590.00"
-                  r="26.00"
-                  fill="#60a5fa" opacity=".04"/>
-
-          <circle cx="600.00" cy="590.00"
-                  r="19.00"
-                  stroke="#60a5fa"
-                  stroke-dasharray="2 6"
-                  fill="none" opacity=".4"/>
-
-          <circle cx="600.00" cy="590.00"
-                  r="12.00"
-                  fill="#60a5fa"
-                  opacity=".85"/>
-
-          <ellipse cx="600.00" cy="590.00"
-                   rx="20.00"
-                   ry="5"
-                   transform="rotate(-25 600.00 590.00)"
-                   fill="none"
-                   stroke="#60a5fa"/>
-
-          <text x="600.00" y="628.00"
-                text-anchor="middle"
-                font-size="11"
-                fill="#e2e8f0">magnetic-field</text>
-
-          <text x="600.00" y="642.00"
-                text-anchor="middle"
-                font-size="9"
-                fill="#60a5fa">
-            TypeScript
-          </text>
-        </g>
-        
-        <g>
-          <title>student-space</title>
-
-          <circle cx="452.78" cy="530.00"
-                  r="26.00"
-                  fill="#fbbf24" opacity=".04"/>
-
-          <circle cx="452.78" cy="530.00"
-                  r="19.00"
-                  stroke="#fbbf24"
-                  stroke-dasharray="2 6"
-                  fill="none" opacity=".4"/>
-
-          <circle cx="452.78" cy="530.00"
-                  r="12.00"
-                  fill="#fbbf24"
-                  opacity=".85"/>
-
-          <ellipse cx="452.78" cy="530.00"
-                   rx="20.00"
-                   ry="5"
-                   transform="rotate(-25 452.78 530.00)"
-                   fill="none"
-                   stroke="#fbbf24"/>
-
-          <text x="452.78" y="568.00"
-                text-anchor="middle"
-                font-size="11"
-                fill="#e2e8f0">student-space</text>
-
-          <text x="452.78" y="582.00"
-                text-anchor="middle"
-                font-size="9"
-                fill="#fbbf24">
-            Python
-          </text>
-        </g>
-        
-        <g>
-          <title>nexus-os</title>
 
           <circle cx="452.78" cy="410.00"
                   r="26.00"
@@ -1685,7 +1685,7 @@
           <text x="452.78" y="448.00"
                 text-anchor="middle"
                 font-size="11"
-                fill="#e2e8f0">nexus-os</text>
+                fill="#e2e8f0">magnetic-field</text>
 
           <text x="452.78" y="462.00"
                 text-anchor="middle"
@@ -1696,21 +1696,21 @@
         </g>
         
         <g>
-          <title>quiz-nexus</title>
+          <title>student-space</title>
 
           <circle cx="811.00" cy="297.08"
                   r="26.00"
-                  fill="#60a5fa" opacity=".04"/>
+                  fill="#fbbf24" opacity=".04"/>
 
           <circle cx="811.00" cy="297.08"
                   r="19.00"
-                  stroke="#60a5fa"
+                  stroke="#fbbf24"
                   stroke-dasharray="2 6"
                   fill="none" opacity=".4"/>
 
           <circle cx="811.00" cy="297.08"
                   r="12.00"
-                  fill="#60a5fa"
+                  fill="#fbbf24"
                   opacity=".85"/>
 
           <ellipse cx="811.00" cy="297.08"
@@ -1718,14 +1718,52 @@
                    ry="5"
                    transform="rotate(-25 811.00 297.08)"
                    fill="none"
-                   stroke="#60a5fa"/>
+                   stroke="#fbbf24"/>
 
           <text x="811.00" y="335.08"
                 text-anchor="middle"
                 font-size="11"
-                fill="#e2e8f0">quiz-nexus</text>
+                fill="#e2e8f0">student-space</text>
 
           <text x="811.00" y="349.08"
+                text-anchor="middle"
+                font-size="9"
+                fill="#fbbf24">
+            Python
+          </text>
+        </g>
+        
+        <g>
+          <title>nexus-os</title>
+
+          <circle cx="912.11" cy="419.25"
+                  r="26.00"
+                  fill="#60a5fa" opacity=".04"/>
+
+          <circle cx="912.11" cy="419.25"
+                  r="19.00"
+                  stroke="#60a5fa"
+                  stroke-dasharray="2 6"
+                  fill="none" opacity=".4"/>
+
+          <circle cx="912.11" cy="419.25"
+                  r="12.00"
+                  fill="#60a5fa"
+                  opacity=".85"/>
+
+          <ellipse cx="912.11" cy="419.25"
+                   rx="20.00"
+                   ry="5"
+                   transform="rotate(-25 912.11 419.25)"
+                   fill="none"
+                   stroke="#60a5fa"/>
+
+          <text x="912.11" y="457.25"
+                text-anchor="middle"
+                font-size="11"
+                fill="#e2e8f0">nexus-os</text>
+
+          <text x="912.11" y="471.25"
                 text-anchor="middle"
                 font-size="9"
                 fill="#60a5fa">
@@ -1734,45 +1772,7 @@
         </g>
         
         <g>
-          <title>quiz</title>
-
-          <circle cx="912.11" cy="419.25"
-                  r="26.00"
-                  fill="#fde047" opacity=".04"/>
-
-          <circle cx="912.11" cy="419.25"
-                  r="19.00"
-                  stroke="#fde047"
-                  stroke-dasharray="2 6"
-                  fill="none" opacity=".4"/>
-
-          <circle cx="912.11" cy="419.25"
-                  r="12.00"
-                  fill="#fde047"
-                  opacity=".85"/>
-
-          <ellipse cx="912.11" cy="419.25"
-                   rx="20.00"
-                   ry="5"
-                   transform="rotate(-25 912.11 419.25)"
-                   fill="none"
-                   stroke="#fde047"/>
-
-          <text x="912.11" y="457.25"
-                text-anchor="middle"
-                font-size="11"
-                fill="#e2e8f0">quiz</text>
-
-          <text x="912.11" y="471.25"
-                text-anchor="middle"
-                font-size="9"
-                fill="#fde047">
-            JavaScript
-          </text>
-        </g>
-        
-        <g>
-          <title>social-srs-presentation</title>
+          <title>quiz-nexus</title>
 
           <circle cx="894.01" cy="560.80"
                   r="26.00"
@@ -1799,7 +1799,7 @@
           <text x="894.01" y="598.80"
                 text-anchor="middle"
                 font-size="11"
-                fill="#e2e8f0">social-srs-presentation</text>
+                fill="#e2e8f0">quiz-nexus</text>
 
           <text x="894.01" y="612.80"
                 text-anchor="middle"
@@ -1810,21 +1810,21 @@
         </g>
         
         <g>
-          <title>social-interaction-presentation</title>
+          <title>social-srs-presentation</title>
 
           <circle cx="763.60" cy="667.67"
                   r="26.00"
-                  fill="#fde047" opacity=".04"/>
+                  fill="#60a5fa" opacity=".04"/>
 
           <circle cx="763.60" cy="667.67"
                   r="19.00"
-                  stroke="#fde047"
+                  stroke="#60a5fa"
                   stroke-dasharray="2 6"
                   fill="none" opacity=".4"/>
 
           <circle cx="763.60" cy="667.67"
                   r="12.00"
-                  fill="#fde047"
+                  fill="#60a5fa"
                   opacity=".85"/>
 
           <ellipse cx="763.60" cy="667.67"
@@ -1832,14 +1832,52 @@
                    ry="5"
                    transform="rotate(-25 763.60 667.67)"
                    fill="none"
-                   stroke="#fde047"/>
+                   stroke="#60a5fa"/>
 
           <text x="763.60" y="705.67"
                 text-anchor="middle"
                 font-size="11"
-                fill="#e2e8f0">social-interaction-p...</text>
+                fill="#e2e8f0">social-srs-presentation</text>
 
           <text x="763.60" y="719.67"
+                text-anchor="middle"
+                font-size="9"
+                fill="#60a5fa">
+            TypeScript
+          </text>
+        </g>
+        
+        <g>
+          <title>social-interaction-presentation</title>
+
+          <circle cx="570.70" cy="699.03"
+                  r="26.00"
+                  fill="#fde047" opacity=".04"/>
+
+          <circle cx="570.70" cy="699.03"
+                  r="19.00"
+                  stroke="#fde047"
+                  stroke-dasharray="2 6"
+                  fill="none" opacity=".4"/>
+
+          <circle cx="570.70" cy="699.03"
+                  r="12.00"
+                  fill="#fde047"
+                  opacity=".85"/>
+
+          <ellipse cx="570.70" cy="699.03"
+                   rx="20.00"
+                   ry="5"
+                   transform="rotate(-25 570.70 699.03)"
+                   fill="none"
+                   stroke="#fde047"/>
+
+          <text x="570.70" y="737.03"
+                text-anchor="middle"
+                font-size="11"
+                fill="#e2e8f0">social-interaction-p...</text>
+
+          <text x="570.70" y="751.03"
                 text-anchor="middle"
                 font-size="9"
                 fill="#fde047">
@@ -1849,44 +1887,6 @@
         
         <g>
           <title>it-engineering-ecosystem</title>
-
-          <circle cx="570.70" cy="699.03"
-                  r="26.00"
-                  fill="#fb923c" opacity=".04"/>
-
-          <circle cx="570.70" cy="699.03"
-                  r="19.00"
-                  stroke="#fb923c"
-                  stroke-dasharray="2 6"
-                  fill="none" opacity=".4"/>
-
-          <circle cx="570.70" cy="699.03"
-                  r="12.00"
-                  fill="#fb923c"
-                  opacity=".85"/>
-
-          <ellipse cx="570.70" cy="699.03"
-                   rx="20.00"
-                   ry="5"
-                   transform="rotate(-25 570.70 699.03)"
-                   fill="none"
-                   stroke="#fb923c"/>
-
-          <text x="570.70" y="737.03"
-                text-anchor="middle"
-                font-size="11"
-                fill="#e2e8f0">it-engineering-ecosy...</text>
-
-          <text x="570.70" y="751.03"
-                text-anchor="middle"
-                font-size="9"
-                fill="#fb923c">
-            HTML
-          </text>
-        </g>
-        
-        <g>
-          <title>it-roles-presentation</title>
 
           <circle cx="389.00" cy="642.92"
                   r="26.00"
@@ -1913,7 +1913,7 @@
           <text x="389.00" y="680.92"
                 text-anchor="middle"
                 font-size="11"
-                fill="#e2e8f0">it-roles-presentation</text>
+                fill="#e2e8f0">it-engineering-ecosy...</text>
 
           <text x="389.00" y="694.92"
                 text-anchor="middle"
@@ -1924,21 +1924,21 @@
         </g>
         
         <g>
-          <title>it-industry-presentation</title>
+          <title>it-roles-presentation</title>
 
           <circle cx="287.89" cy="520.75"
                   r="26.00"
-                  fill="#c084fc" opacity=".04"/>
+                  fill="#fb923c" opacity=".04"/>
 
           <circle cx="287.89" cy="520.75"
                   r="19.00"
-                  stroke="#c084fc"
+                  stroke="#fb923c"
                   stroke-dasharray="2 6"
                   fill="none" opacity=".4"/>
 
           <circle cx="287.89" cy="520.75"
                   r="12.00"
-                  fill="#c084fc"
+                  fill="#fb923c"
                   opacity=".85"/>
 
           <ellipse cx="287.89" cy="520.75"
@@ -1946,37 +1946,37 @@
                    ry="5"
                    transform="rotate(-25 287.89 520.75)"
                    fill="none"
-                   stroke="#c084fc"/>
+                   stroke="#fb923c"/>
 
           <text x="287.89" y="558.75"
                 text-anchor="middle"
                 font-size="11"
-                fill="#e2e8f0">it-industry-presenta...</text>
+                fill="#e2e8f0">it-roles-presentation</text>
 
           <text x="287.89" y="572.75"
                 text-anchor="middle"
                 font-size="9"
-                fill="#c084fc">
-            CSS
+                fill="#fb923c">
+            HTML
           </text>
         </g>
         
         <g>
-          <title>arch-caelestia-guide</title>
+          <title>it-industry-presentation</title>
 
           <circle cx="305.99" cy="379.20"
                   r="26.00"
-                  fill="#94a3b8" opacity=".04"/>
+                  fill="#c084fc" opacity=".04"/>
 
           <circle cx="305.99" cy="379.20"
                   r="19.00"
-                  stroke="#94a3b8"
+                  stroke="#c084fc"
                   stroke-dasharray="2 6"
                   fill="none" opacity=".4"/>
 
           <circle cx="305.99" cy="379.20"
                   r="12.00"
-                  fill="#94a3b8"
+                  fill="#c084fc"
                   opacity=".85"/>
 
           <ellipse cx="305.99" cy="379.20"
@@ -1984,18 +1984,18 @@
                    ry="5"
                    transform="rotate(-25 305.99 379.20)"
                    fill="none"
-                   stroke="#94a3b8"/>
+                   stroke="#c084fc"/>
 
           <text x="305.99" y="417.20"
                 text-anchor="middle"
                 font-size="11"
-                fill="#e2e8f0">arch-caelestia-guide</text>
+                fill="#e2e8f0">it-industry-presenta...</text>
 
           <text x="305.99" y="431.20"
                 text-anchor="middle"
                 font-size="9"
-                fill="#94a3b8">
-            Other
+                fill="#c084fc">
+            CSS
           </text>
         </g>
         

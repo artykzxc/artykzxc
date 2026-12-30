@@ -198,6 +198,8 @@ An interactive exploration of encryption concepts.
 
 | Repository | Language | Release |
 | :--- | :--- | :--- |
+| [arch-caelestia-guide](https://github.com/artykzxc/arch-caelestia-guide) | Other | — |
+| [quiz](https://github.com/artykzxc/quiz) | JavaScript | — |
 | [1A](https://github.com/artykzxc/1A) | JavaScript | v4.1.0 |
 | [english-lab](https://github.com/artykzxc/english-lab) | HTML | v1.0.0 |
 | [social-matrix](https://github.com/artykzxc/social-matrix) | TypeScript | v1.2.0 |
@@ -205,13 +207,11 @@ An interactive exploration of encryption concepts.
 | [student-space](https://github.com/artykzxc/student-space) | Python | — |
 | [nexus-os](https://github.com/artykzxc/nexus-os) | TypeScript | — |
 | [quiz-nexus](https://github.com/artykzxc/quiz-nexus) | TypeScript | — |
-| [quiz](https://github.com/artykzxc/quiz) | JavaScript | — |
 | [social-srs-presentation](https://github.com/artykzxc/social-srs-presentation) | TypeScript | — |
 | [social-interaction-presentation](https://github.com/artykzxc/social-interaction-presentation) | JavaScript | — |
 | [it-engineering-ecosystem](https://github.com/artykzxc/it-engineering-ecosystem) | HTML | — |
 | [it-roles-presentation](https://github.com/artykzxc/it-roles-presentation) | HTML | — |
 | [it-industry-presentation](https://github.com/artykzxc/it-industry-presentation) | CSS | — |
-| [arch-caelestia-guide](https://github.com/artykzxc/arch-caelestia-guide) | Other | — |
 | [project-2](https://github.com/artykzxc/project-2) | HTML | — |
 | [cryptography-presentation](https://github.com/artykzxc/cryptography-presentation) | HTML | — |
 | [transposition-cipher](https://github.com/artykzxc/transposition-cipher) | HTML | — |
