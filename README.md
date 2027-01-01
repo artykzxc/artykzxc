@@ -198,7 +198,7 @@ An interactive exploration of encryption concepts.
 
 | Repository | Language | Release |
 | :--- | :--- | :--- |
-| [1A](https://github.com/artykzxc/1A) | JavaScript | v4.1.0 |
+| [1A](https://github.com/artykzxc/1A) | JavaScript | v4.1.1 |
 | [arch-caelestia-guide](https://github.com/artykzxc/arch-caelestia-guide) | Other | — |
 | [quiz](https://github.com/artykzxc/quiz) | JavaScript | — |
 | [english-lab](https://github.com/artykzxc/english-lab) | HTML | v1.0.0 |
